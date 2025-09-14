@@ -1,0 +1,54 @@
+*{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif,'sans-serif';
+}
+.card{
+    background-color: #80dd0f;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin: 16px;
+    width: fit-content;
+    text-align: center;
+    transition: 0.3s ease-in-out;
+    justify-content: space-between;
+    
+    
+}
+.Cardimg{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.cardTitle {
+    font-size: 1.5em;
+    margin-bottom: 8px;
+}
+.cardParagraph {
+    font-size: 15px;
+    color: #555;
+    width: 300px
+   
+}
+.card:hover {
+    background-color: #e0e0e0;
+    transform: scale(1.02);
+    transition: transform 0.3s, background-color 0.3s ease-in-out; 
+    cursor: pointer;
+}
+.Card{
+    display: inline-flex;
+    justify-content: center;
+    transition: all 0.3s card1 ease-in-out;
+}
+
+
+@keyframes card1{
+   0%{
+    opacity: 0;
+   }
+   100%{
+    opacity: 1;
+   }
+}
